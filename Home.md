@@ -5,3 +5,6 @@ ser.leaderbb.com
 
 IP:
 47.97.27.83
+
+sql:
+http://47.97.27.83/phpmyadmin/
