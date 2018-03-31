@@ -16,5 +16,10 @@ rd1
 email:
 svacationvancouver
 
+version:
+centos 6.8
+2.6.32-696.6.3.el6.x86_64
+
+
 
 
